@@ -1,0 +1,12 @@
+[
+  {
+    "nickname": "phoang1366-bot",
+    "server": "irc.oftc.net",
+
+    "channelMapping": {
+      "800583509571928075": "#vgcdiscord1366"
+    },
+
+    "ircNickColor": false
+  }
+]

@@ -1,0 +1,16 @@
+PyQRCode
+discord
+flask==1.1.4
+opencv-python
+pygelbooru
+pyjokes
+pypng
+pytz
+pyzbar
+qrtools
+replit
+wikipedia
+wolframalpha
+youtube-search
+markupsafe==2.0.1
+lxml
